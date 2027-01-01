@@ -1,47 +1,82 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Cloud and DevOps portfolio showcasing AWS, Linux, Docker and CI/CD projects.">
+
+    <meta name="description"
+          content="Cloud and DevOps portfolio showcasing AWS, Linux, Docker and CI/CD projects.">
+
     <title>CloudForge | Cloud & DevOps Portfolio</title>
+
     <link rel="stylesheet" href="style.css">
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+          rel="stylesheet">
 </head>
 
 <body>
 
-    <!-- Navigation -->
-    <header class="header">
-        <nav class="navbar container">
-            <a href="#" class="logo">Cloud<span>Forge.</span></a>
 
-            <ul class="nav-links">
+    <header class="header" id="top">
+
+        <nav class="navbar container">
+
+            <a href="#home" class="logo">
+                Cloud<span>Forge.</span>
+            </a>
+
+            <button class="menu-toggle"
+                    id="menuToggle"
+                    aria-label="Open navigation"
+                    aria-expanded="false">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+
                 <li><a href="#home">Home</a></li>
                 <li><a href="#about">About</a></li>
                 <li><a href="#skills">Skills</a></li>
                 <li><a href="#projects">Projects</a></li>
                 <li><a href="#contact" class="nav-button">Contact Me</a></li>
+
             </ul>
+
+            <button class="theme-toggle"
+                    id="themeToggle"
+                    aria-label="Switch color theme">
+                ☀️
+            </button>
+
         </nav>
+
     </header>
+
 
     <main>
 
-        <!-- Hero Section -->
+
         <section class="hero" id="home">
+
             <div class="hero-glow"></div>
 
             <div class="container hero-content">
-                <div class="hero-text">
-                    <span class="status">
-                        <span class="status-dot"></span>
-                        Available for opportunities
-                    </span>
 
-                    <p class="intro">HELLO, I'M A CLOUD & DEVOPS ENTHUSIAST</p>
+                <div class="hero-text">
+
+                    <div class="status">
+                        <span class="status-dot"></span>
+                        Learning, building and growing
+                    </div>
+
+                    <p class="intro">
+                        HELLO, I'M A CLOUD & DEVOPS ENTHUSIAST
+                    </p>
 
                     <h1>
                         Building the
@@ -50,269 +85,558 @@
                     </h1>
 
                     <p class="hero-description">
-                        I explore cloud infrastructure, automation and modern
-                        deployment technologies to build scalable and reliable
-                        applications.
+                        Exploring cloud infrastructure, automation and
+                        modern deployment technologies to build scalable,
+                        secure and reliable applications.
                     </p>
 
                     <div class="hero-buttons">
-                        <a href="#projects" class="btn btn-primary">Explore Projects ↗</a>
-                        <a href="#about" class="btn btn-secondary">Discover More</a>
+
+                        <a href="#projects" class="btn btn-primary">
+                            Explore Projects ↗
+                        </a>
+
+                        <a href="#about" class="btn btn-secondary">
+                            Discover More
+                        </a>
+
                     </div>
 
                     <div class="hero-stats">
+
                         <div>
-                            <h3>05+</h3>
+                            <h3>06+</h3>
                             <p>Technologies</p>
                         </div>
+
                         <div>
                             <h3>03+</h3>
                             <p>Projects</p>
                         </div>
+
                         <div>
                             <h3>100%</h3>
                             <p>Learning Mindset</p>
                         </div>
+
                     </div>
+
                 </div>
 
+
+
                 <div class="hero-visual">
+
                     <div class="terminal">
+
                         <div class="terminal-header">
+
                             <div class="terminal-dots">
-                                <span></span><span></span><span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
                             </div>
+
                             <p>cloud-terminal</p>
+
                         </div>
 
                         <div class="terminal-body">
-                            <p><span class="green">user@cloudforge</span>:~$ whoami</p>
-                            <h2>Cloud & DevOps Engineer</h2>
 
-                            <p><span class="green">user@cloudforge</span>:~$ skills</p>
-                            <p class="terminal-output">AWS · Linux · Docker</p>
-                            <p class="terminal-output">Git · GitHub Actions</p>
-                            <p class="terminal-output">CI/CD · Automation</p>
+                            <p>
+                                <span class="green">user@cloudforge</span>:~$ whoami
+                            </p>
 
-                            <p><span class="green">user@cloudforge</span>:~$ status</p>
-                            <p class="success">● Building and learning...</p>
+                            <h2>Cloud & DevOps Enthusiast</h2>
 
-                            <p><span class="green">user@cloudforge</span>:~$ <span class="cursor">_</span></p>
+                            <p>
+                                <span class="green">user@cloudforge</span>:~$ skills
+                            </p>
+
+                            <p class="terminal-output">
+                                AWS · Linux · Docker
+                            </p>
+
+                            <p class="terminal-output">
+                                Git · GitHub Actions
+                            </p>
+
+                            <p class="terminal-output">
+                                CI/CD · Automation
+                            </p>
+
+                            <p>
+                                <span class="green">user@cloudforge</span>:~$ status
+                            </p>
+
+                            <p class="success">
+                                ● Building and learning...
+                            </p>
+
+                            <p>
+                                <span class="green">user@cloudforge</span>:~$
+                                <span class="cursor">_</span>
+                            </p>
+
                         </div>
+
                     </div>
 
                     <div class="floating-card card-one">
-                        <span>☁️</span> Cloud Infrastructure
+                        ☁️ Cloud Infrastructure
                     </div>
 
                     <div class="floating-card card-two">
-                        <span>⚙️</span> CI/CD Automation
+                        ⚙️ CI/CD Automation
                     </div>
+
                 </div>
+
             </div>
+
         </section>
 
-        <!-- About Section -->
+
         <section class="section about" id="about">
+
             <div class="container">
+
                 <div class="section-heading">
+
                     <p class="section-label">GET TO KNOW ME</p>
+
                     <h2>About <span>Me</span></h2>
-                    <p>Passionate about technology and continuous improvement.</p>
+
+                    <p>
+                        Passionate about technology and continuous improvement.
+                    </p>
+
                 </div>
+
 
                 <div class="about-content">
-                    <div class="about-card">
+
+                    <article class="about-card">
+
                         <div class="about-icon">☁️</div>
+
                         <h3>My Journey</h3>
-                        <p>
-                            I'm passionate about cloud computing, Linux administration
-                            and DevOps engineering. I enjoy understanding how systems
-                            work and learning how to automate infrastructure and
-                            application deployments.
-                        </p>
-                    </div>
 
-                    <div class="about-card">
+                        <p>
+                            I'm passionate about cloud computing, Linux
+                            administration and DevOps engineering. I enjoy
+                            understanding how systems work and learning
+                            how to automate infrastructure and deployments.
+                        </p>
+
+                    </article>
+
+
+                    <article class="about-card">
+
                         <div class="about-icon">🎯</div>
-                        <h3>My Goal</h3>
-                        <p>
-                            My goal is to develop strong practical skills in AWS,
-                            containerization, CI/CD pipelines and cloud infrastructure
-                            while building real-world projects.
-                        </p>
-                    </div>
 
-                    <div class="about-card">
-                        <div class="about-icon">🚀</div>
-                        <h3>My Approach</h3>
+                        <h3>My Goal</h3>
+
                         <p>
-                            Learn by doing. Experiment, troubleshoot, document
-                            and improve. Every project is an opportunity to
-                            understand technology at a deeper level.
+                            My goal is to develop strong practical skills
+                            in AWS, containerization, CI/CD pipelines and
+                            cloud infrastructure while building real-world
+                            projects.
                         </p>
-                    </div>
+
+                    </article>
+
+
+                    <article class="about-card">
+
+                        <div class="about-icon">🚀</div>
+
+                        <h3>My Approach</h3>
+
+                        <p>
+                            Learn by doing. Experiment, troubleshoot,
+                            document and improve. Every project is an
+                            opportunity to understand technology deeply.
+                        </p>
+
+                    </article>
+
                 </div>
+
             </div>
+
         </section>
 
-        <!-- Skills Section -->
+
         <section class="section skills" id="skills">
+
             <div class="container">
+
                 <div class="section-heading">
+
                     <p class="section-label">WHAT I WORK WITH</p>
+
                     <h2>Technical <span>Skills</span></h2>
-                    <p>Technologies I'm learning and exploring.</p>
+
+                    <p>
+                        Technologies I'm learning and exploring.
+                    </p>
+
                 </div>
 
+
                 <div class="skills-grid">
-                    <div class="skill-card">
+
+                    <article class="skill-card">
                         <div class="skill-icon">☁️</div>
                         <h3>AWS Cloud</h3>
-                        <p>EC2, S3, IAM, CodeBuild, CodePipeline</p>
-                    </div>
+                        <p>EC2, S3, IAM, CodeBuild and CodePipeline</p>
+                    </article>
 
-                    <div class="skill-card">
+                    <article class="skill-card">
                         <div class="skill-icon">🐧</div>
                         <h3>Linux</h3>
                         <p>Shell scripting, permissions, users and services</p>
-                    </div>
+                    </article>
 
-                    <div class="skill-card">
+                    <article class="skill-card">
                         <div class="skill-icon">🐳</div>
                         <h3>Docker</h3>
                         <p>Containers, images, volumes and networking</p>
-                    </div>
+                    </article>
 
-                    <div class="skill-card">
+                    <article class="skill-card">
                         <div class="skill-icon">🔄</div>
                         <h3>CI/CD</h3>
                         <p>GitHub Actions, automated builds and deployment</p>
-                    </div>
+                    </article>
 
-                    <div class="skill-card">
+                    <article class="skill-card">
                         <div class="skill-icon">💻</div>
                         <h3>Programming</h3>
                         <p>HTML, CSS, Java, Python and C++</p>
-                    </div>
+                    </article>
 
-                    <div class="skill-card">
+                    <article class="skill-card">
                         <div class="skill-icon">📦</div>
                         <h3>Git & GitHub</h3>
                         <p>Version control, repositories and collaboration</p>
-                    </div>
+                    </article>
+
                 </div>
+
             </div>
+
         </section>
 
-        <!-- Projects Section -->
+
+
         <section class="section projects" id="projects">
+
             <div class="container">
+
                 <div class="section-heading">
+
                     <p class="section-label">MY RECENT WORK</p>
+
                     <h2>Featured <span>Projects</span></h2>
-                    <p>Some practical projects demonstrating my learning.</p>
+
+                    <p>
+                        Practical projects demonstrating my learning.
+                    </p>
+
                 </div>
 
-                <div class="projects-grid">
 
-                    <article class="project-card">
+
+                <div class="project-controls">
+
+                    <div class="filter-buttons">
+
+                        <button class="filter-btn active"
+                                data-filter="all">
+                            All
+                        </button>
+
+                        <button class="filter-btn"
+                                data-filter="aws">
+                            AWS
+                        </button>
+
+                        <button class="filter-btn"
+                                data-filter="devops">
+                            DevOps
+                        </button>
+
+                        <button class="filter-btn"
+                                data-filter="web">
+                            Web Development
+                        </button>
+
+                    </div>
+
+
+                    <input type="search"
+                           id="projectSearch"
+                           placeholder="Search projects..."
+                           aria-label="Search projects">
+
+                </div>
+
+
+                <p class="project-count" id="projectCount">
+                    Showing 4 projects
+                </p>
+
+
+                <div class="projects-grid" id="projectsGrid">
+
+
+                    <article class="project-card" data-category="aws">
+
                         <div class="project-banner banner-one">
                             <span>☁️</span>
                             <p>AWS CLOUD PROJECT</p>
                         </div>
 
                         <div class="project-info">
+
                             <span class="project-tag">Cloud Computing</span>
-                            <h3>Static Website Hosting on AWS</h3>
+
+                            <h3>Static Website Hosting</h3>
+
                             <p>
-                                Hosted a static website using Amazon S3 and
-                                configured automated deployment through GitHub Actions.
+                                Hosted a static website using Amazon S3
+                                and configured automated deployment
+                                using GitHub Actions and AWS IAM OIDC.
                             </p>
+
                             <div class="tech-tags">
                                 <span>AWS S3</span>
                                 <span>IAM</span>
                                 <span>GitHub Actions</span>
                             </div>
+
                         </div>
+
                     </article>
 
-                    <article class="project-card">
+
+                    <article class="project-card" data-category="devops">
+
                         <div class="project-banner banner-two">
                             <span>🐳</span>
                             <p>CONTAINERIZATION</p>
                         </div>
 
                         <div class="project-info">
+
                             <span class="project-tag">DevOps</span>
+
                             <h3>Dockerized Todo Application</h3>
+
                             <p>
-                                Containerized a full-stack application using
-                                Docker Compose with frontend, backend and MongoDB.
+                                Containerized a full-stack application
+                                using Docker Compose with frontend,
+                                backend and MongoDB services.
                             </p>
+
                             <div class="tech-tags">
                                 <span>Docker</span>
                                 <span>React</span>
                                 <span>Node.js</span>
                             </div>
+
                         </div>
+
                     </article>
 
-                    <article class="project-card">
+
+                    <article class="project-card" data-category="aws">
+
                         <div class="project-banner banner-three">
                             <span>⚙️</span>
                             <p>CI/CD AUTOMATION</p>
                         </div>
 
                         <div class="project-info">
+
                             <span class="project-tag">Automation</span>
+
                             <h3>AWS CI/CD Pipeline</h3>
+
                             <p>
-                                Exploring automated source, build and deployment
-                                workflows using AWS CodePipeline and CodeBuild.
+                                Building automated source and build
+                                workflows using AWS CodePipeline
+                                and CodeBuild.
                             </p>
+
                             <div class="tech-tags">
                                 <span>CodeBuild</span>
                                 <span>CodePipeline</span>
                                 <span>S3</span>
                             </div>
+
                         </div>
+
                     </article>
 
+
+                    <article class="project-card" data-category="web">
+
+                        <div class="project-banner banner-four">
+                            <span>💻</span>
+                            <p>WEB DEVELOPMENT</p>
+                        </div>
+
+                        <div class="project-info">
+
+                            <span class="project-tag">Web Development</span>
+
+                            <h3>Job Application Tracker</h3>
+
+                            <p>
+                                A dashboard project for tracking job
+                                applications, managing application
+                                details and monitoring progress.
+                            </p>
+
+                            <div class="tech-tags">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JavaScript</span>
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
                 </div>
+
+
+                <p class="no-results" id="noResults" hidden>
+                    No projects found. Try another search.
+                </p>
+
             </div>
+
         </section>
 
-        <!-- Contact Section -->
+
+        <!-- ================= CONTACT ================= -->
+
         <section class="section contact" id="contact">
+
             <div class="container">
+
                 <div class="contact-card">
+
                     <p class="section-label">LET'S CONNECT</p>
-                    <h2>Have a project in <span>mind?</span></h2>
+
+                    <h2>
+                        Have a project in <span>mind?</span>
+                    </h2>
+
                     <p>
-                        I'm always interested in learning, collaborating
-                        and exploring new opportunities in cloud technology.
+                        I'm always interested in learning,
+                        collaborating and exploring new
+                        opportunities in cloud technology.
                     </p>
 
-                    <!-- Replace this with your actual email -->
-                    <a href="mailto:your-email@example.com" class="btn btn-primary">
-                        Get in Touch ↗
-                    </a>
+
+                    <form id="contactForm">
+
+                        <div class="form-group">
+
+                            <label for="name">Your Name</label>
+
+                            <input type="text"
+                                   id="name"
+                                   name="name"
+                                   placeholder="Enter your name"
+                                   minlength="2"
+                                   required>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="email">Your Email</label>
+
+                            <input type="email"
+                                   id="email"
+                                   name="email"
+                                   placeholder="Enter your email"
+                                   required>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="message">Your Message</label>
+
+                            <textarea id="message"
+                                      name="message"
+                                      rows="5"
+                                      minlength="10"
+                                      placeholder="Write your message..."
+                                      required></textarea>
+
+                        </div>
+
+
+                        <button type="submit"
+                                class="btn btn-primary submit-btn">
+                            Send Message ↗
+                        </button>
+
+                        <p id="formStatus" role="status" aria-live="polite"></p>
+
+                    </form>
+
                 </div>
+
             </div>
+
         </section>
 
     </main>
 
-    <!-- Footer -->
+
+    <!-- ================= FOOTER ================= -->
+
     <footer class="footer">
+
         <div class="container footer-content">
-            <a href="#" class="logo">Cloud<span>Forge.</span></a>
+
+            <a href="#home" class="logo">
+                Cloud<span>Forge.</span>
+            </a>
+
             <p>Designed with passion. Built for the cloud.</p>
-            <p class="copyright">© 2026 CloudForge. All rights reserved.</p>
+
+            <p class="copyright">
+                © <span id="currentYear"></span> CloudForge.
+                All rights reserved.
+            </p>
+
         </div>
+
     </footer>
+
+
+    <button id="backToTop"
+            class="back-to-top"
+            aria-label="Back to top">
+        ↑
+    </button>
+
+
+    <script src="script.js"></script>
 
 </body>
 </html>
-```
